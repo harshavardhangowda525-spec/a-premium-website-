@@ -12,6 +12,12 @@ npm run dev
 
 `npm run build` followed by `npm start` serves the production version.
 
+## Deploy to Cloudflare
+
+`npm run build:static` writes a static site to `out/`, which Cloudflare Workers serves as static assets.
+Set `NEXT_PUBLIC_SITE_URL` to the live address first. The demo is hidden from search engines;
+build with `ALLOW_INDEXING=1` once the clinic approves the site.
+
 ## Edit the content
 
 | What | Where |
